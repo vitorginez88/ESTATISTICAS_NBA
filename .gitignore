@@ -1,20 +1,13 @@
-# Ambiente Virtual
 venv/
 env/
 ENV/
-
-# Arquivos temporários do Python
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
-
-# Configurações do VS Code e do sistema
 .vscode/
 .DS_Store
 Thumbs.db
-
-# Dados locais e variáveis de ambiente (se usar no futuro)
 .env
 data/raw/*
 !data/raw/.gitkeep

@@ -13,4 +13,5 @@ Painel interativo em Python e Streamlit para consultar partidas de times da NBA 
    ```bash
    pip install -r requirements.txt
 2. Run:
+   ```bash
    streamlit run app.py
